@@ -1,0 +1,807 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Resources.Extensions, Version=8.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Resources.Extensions, Version=8.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51</value>
+  </resheader>
+  <data name="Shell_AppTitle" xml:space="preserve">
+    <value>Sổ B2</value>
+  </data>
+  <data name="Shell_LoginTab" xml:space="preserve">
+    <value>Đăng nhập</value>
+  </data>
+  <data name="Login_AppTitle" xml:space="preserve">
+    <value>SỔ B2 — CHI MA</value>
+  </data>
+  <data name="Login_AppSubtitle" xml:space="preserve">
+    <value>Phần mềm quản lý thông quan</value>
+  </data>
+  <data name="Login_UsernameLabel" xml:space="preserve">
+    <value>Tên đăng nhập</value>
+  </data>
+  <data name="Login_PasswordLabel" xml:space="preserve">
+    <value>Mật khẩu</value>
+  </data>
+  <data name="Login_Submit" xml:space="preserve">
+    <value>ĐĂNG NHẬP</value>
+  </data>
+  <data name="Login_ShowPasswordToggle" xml:space="preserve">
+    <value>Hiện/ẩn mật khẩu</value>
+  </data>
+  <data name="Login_Error_Generic" xml:space="preserve">
+    <value>Sai tên đăng nhập hoặc mật khẩu</value>
+  </data>
+  <data name="Login_AccountLocked" xml:space="preserve">
+    <value>Tài khoản tạm khóa 15 phút.</value>
+  </data>
+  <data name="Users_PageTitle" xml:space="preserve">
+    <value>Quản trị &gt; Người dùng</value>
+  </data>
+  <data name="Users_Loading" xml:space="preserve">
+    <value>Đang tải…</value>
+  </data>
+  <data name="Users_Error_Load" xml:space="preserve">
+    <value>Không tải được danh sách (kiểm tra kết nối tới máy chủ).</value>
+  </data>
+  <data name="Users_Add" xml:space="preserve">
+    <value>+ Thêm người dùng</value>
+  </data>
+  <data name="Users_Filter_Label" xml:space="preserve">
+    <value>Lọc:</value>
+  </data>
+  <data name="Users_Filter_Hint" xml:space="preserve">
+    <value>Lọc theo trạng thái</value>
+  </data>
+  <data name="Users_Filter_All" xml:space="preserve">
+    <value>Tất cả</value>
+  </data>
+  <data name="Users_Filter_Active" xml:space="preserve">
+    <value>Đang hoạt động</value>
+  </data>
+  <data name="Users_Filter_Inactive" xml:space="preserve">
+    <value>Đã vô hiệu hóa</value>
+  </data>
+  <data name="Users_Search_Placeholder" xml:space="preserve">
+    <value>🔍 Tìm theo tên</value>
+  </data>
+  <data name="Users_Col_Username" xml:space="preserve">
+    <value>Username</value>
+  </data>
+  <data name="Users_Col_FullName" xml:space="preserve">
+    <value>Họ tên</value>
+  </data>
+  <data name="Users_Col_Role" xml:space="preserve">
+    <value>Vai trò</value>
+  </data>
+  <data name="Users_Col_Status" xml:space="preserve">
+    <value>Trạng thái</value>
+  </data>
+  <data name="Users_Col_Actions" xml:space="preserve">
+    <value>Thao tác</value>
+  </data>
+  <data name="Users_Role_Admin" xml:space="preserve">
+    <value>Admin</value>
+  </data>
+  <data name="Users_Role_Operator" xml:space="preserve">
+    <value>Operator</value>
+  </data>
+  <data name="Users_Role_Supervisor" xml:space="preserve">
+    <value>Supervisor</value>
+  </data>
+  <data name="Users_Status_Active" xml:space="preserve">
+    <value>✅ Đang hoạt động</value>
+  </data>
+  <data name="Users_Status_Inactive" xml:space="preserve">
+    <value>❌ Đã vô hiệu hóa</value>
+  </data>
+  <data name="Users_Action_Edit" xml:space="preserve">
+    <value>✏️ Sửa</value>
+  </data>
+  <data name="Users_Action_ResetPassword" xml:space="preserve">
+    <value>🔑 Reset mật khẩu</value>
+  </data>
+  <data name="Users_Action_Deactivate" xml:space="preserve">
+    <value>🚫 Vô hiệu hóa</value>
+  </data>
+  <data name="Users_Action_Reactivate" xml:space="preserve">
+    <value>✅ Kích hoạt lại</value>
+  </data>
+  <data name="Users_Empty_Icon" xml:space="preserve">
+    <value>👥</value>
+  </data>
+  <data name="Users_Empty_Heading" xml:space="preserve">
+    <value>Không có người dùng phù hợp</value>
+  </data>
+  <data name="Users_Summary_Format" xml:space="preserve">
+    <value>{0} người dùng ({1} đang hoạt động)</value>
+  </data>
+  <data name="Users_LastUpdated_Format" xml:space="preserve">
+    <value>Tải thành công lần cuối lúc {0}</value>
+  </data>
+  <data name="Users_Dialog_CreateTitle" xml:space="preserve">
+    <value>Thêm người dùng</value>
+  </data>
+  <data name="Users_Dialog_EditTitle" xml:space="preserve">
+    <value>Sửa người dùng</value>
+  </data>
+  <data name="Users_Dialog_CloseGlyph" xml:space="preserve">
+    <value>×</value>
+  </data>
+  <data name="Users_Dialog_UsernameLabel" xml:space="preserve">
+    <value>Username *</value>
+  </data>
+  <data name="Users_Dialog_FullNameLabel" xml:space="preserve">
+    <value>Họ và tên *</value>
+  </data>
+  <data name="Users_Dialog_RoleLabel" xml:space="preserve">
+    <value>Vai trò *</value>
+  </data>
+  <data name="Users_Dialog_PasswordLabel" xml:space="preserve">
+    <value>Mật khẩu tạm thời *</value>
+  </data>
+  <data name="Users_Dialog_Generate" xml:space="preserve">
+    <value>Sinh</value>
+  </data>
+  <data name="Users_Dialog_GenerateHint" xml:space="preserve">
+    <value>Sinh mật khẩu tạm thời ngẫu nhiên</value>
+  </data>
+  <data name="Users_Dialog_PasswordRules" xml:space="preserve">
+    <value>(≥10 ký tự, 3/4 nhóm)</value>
+  </data>
+  <data name="Users_Dialog_MustChangeWarning" xml:space="preserve">
+    <value>⚠️ Người dùng phải đổi MK khi đăng nhập lần đầu</value>
+  </data>
+  <data name="Users_Dialog_CreateSubmit" xml:space="preserve">
+    <value>Tạo người dùng</value>
+  </data>
+  <data name="Users_Error_UsernameInvalid" xml:space="preserve">
+    <value>Username phải bắt đầu bằng chữ thường, dài 3–50 ký tự, chỉ gồm a–z, 0–9 và dấu gạch dưới.</value>
+  </data>
+  <data name="Users_Error_FullNameRequired" xml:space="preserve">
+    <value>Vui lòng nhập họ và tên.</value>
+  </data>
+  <data name="Users_Error_RoleRequired" xml:space="preserve">
+    <value>Vui lòng chọn vai trò.</value>
+  </data>
+  <data name="Users_Error_PasswordWeak" xml:space="preserve">
+    <value>Mật khẩu tạm thời cần ít nhất 10 ký tự và 3/4 nhóm: chữ hoa, chữ thường, chữ số, ký tự đặc biệt.</value>
+  </data>
+  <data name="Users_Error_UsernameTaken" xml:space="preserve">
+    <value>Username đã tồn tại. Vui lòng chọn username khác.</value>
+  </data>
+  <data name="Users_Error_CannotDeactivateSelf" xml:space="preserve">
+    <value>Không thể tự vô hiệu hóa tài khoản đang đăng nhập.</value>
+  </data>
+  <data name="Users_Error_LastAdminLockout" xml:space="preserve">
+    <value>Không thể vô hiệu hóa hoặc hạ quyền Admin cuối cùng đang hoạt động.</value>
+  </data>
+  <data name="Users_Error_Validation" xml:space="preserve">
+    <value>Dữ liệu không hợp lệ. Vui lòng kiểm tra lại các trường.</value>
+  </data>
+  <data name="Users_Error_Save" xml:space="preserve">
+    <value>Không lưu được thay đổi. Vui lòng thử lại.</value>
+  </data>
+  <data name="Users_Toast_Updated_Format" xml:space="preserve">
+    <value>Đã cập nhật người dùng {0}</value>
+  </data>
+  <data name="Users_Toast_Deactivated_Format" xml:space="preserve">
+    <value>Đã vô hiệu hóa {0}</value>
+  </data>
+  <data name="Users_Toast_Reactivated_Format" xml:space="preserve">
+    <value>Đã kích hoạt lại {0}</value>
+  </data>
+  <data name="Users_Deactivate_ConfirmTitle" xml:space="preserve">
+    <value>Vô hiệu hóa người dùng</value>
+  </data>
+  <data name="Users_Deactivate_ConfirmMessage_Format" xml:space="preserve">
+    <value>Vô hiệu hóa {0}? Người dùng sẽ không đăng nhập được nữa. Lịch sử không bị xóa.</value>
+  </data>
+  <data name="Users_ResetPassword_ConfirmTitle" xml:space="preserve">
+    <value>Reset mật khẩu</value>
+  </data>
+  <data name="Users_ResetPassword_ConfirmMessage_Format" xml:space="preserve">
+    <value>Đặt mật khẩu tạm thời mới cho {0}? Mật khẩu hiện tại sẽ không dùng được nữa.</value>
+  </data>
+  <data name="Users_ResetPassword_ConfirmAccept" xml:space="preserve">
+    <value>Reset mật khẩu</value>
+  </data>
+  <data name="Users_ResetPassword_DoneTitle" xml:space="preserve">
+    <value>Đã reset mật khẩu</value>
+  </data>
+  <data name="Users_Create_DoneTitle" xml:space="preserve">
+    <value>Đã tạo người dùng</value>
+  </data>
+  <data name="Users_TemporaryPassword_Message_Format" xml:space="preserve">
+    <value>Mật khẩu tạm thời của {0}:
+
+{1}
+
+Ghi lại và giao cho người dùng. Người dùng phải đổi mật khẩu khi đăng nhập lần đầu.</value>
+  </data>
+  <data name="ChangePassword_PageTitle" xml:space="preserve">
+    <value>Đổi mật khẩu</value>
+  </data>
+  <data name="ChangePassword_Subtitle" xml:space="preserve">
+    <value>Đăng nhập lần đầu — bạn cần đổi mật khẩu trước khi tiếp tục.</value>
+  </data>
+  <data name="ChangePassword_CurrentLabel" xml:space="preserve">
+    <value>Mật khẩu hiện tại</value>
+  </data>
+  <data name="ChangePassword_NewLabel" xml:space="preserve">
+    <value>Mật khẩu mới</value>
+  </data>
+  <data name="ChangePassword_ConfirmLabel" xml:space="preserve">
+    <value>Nhập lại mật khẩu mới</value>
+  </data>
+  <data name="ChangePassword_ComplexityHint" xml:space="preserve">
+    <value>≥ 10 ký tự, bao gồm 3 trong 4 nhóm: chữ hoa, chữ thường, số, ký tự đặc biệt.</value>
+  </data>
+  <data name="ChangePassword_Submit" xml:space="preserve">
+    <value>LƯU MẬT KHẨU MỚI</value>
+  </data>
+  <data name="ChangePassword_Error_Mismatch" xml:space="preserve">
+    <value>Hai mật khẩu mới không khớp.</value>
+  </data>
+  <data name="ChangePassword_Error_Weak" xml:space="preserve">
+    <value>Mật khẩu mới chưa đủ độ phức tạp.</value>
+  </data>
+  <data name="ChangePassword_Error_WrongCurrent" xml:space="preserve">
+    <value>Mật khẩu hiện tại không đúng.</value>
+  </data>
+  <data name="ChangePassword_Error_Generic" xml:space="preserve">
+    <value>Không đổi được mật khẩu (kiểm tra kết nối tới máy chủ).</value>
+  </data>
+  <data name="ChangePassword_SuccessRelogin" xml:space="preserve">
+    <value>Đổi mật khẩu thành công. Vui lòng đăng nhập lại.</value>
+  </data>
+  <data name="Common_Logout" xml:space="preserve">
+    <value>Đăng xuất</value>
+  </data>
+  <data name="Common_Yes" xml:space="preserve">
+    <value>Có</value>
+  </data>
+  <data name="Common_No" xml:space="preserve">
+    <value>Không</value>
+  </data>
+  <data name="Common_Cancel" xml:space="preserve">
+    <value>Hủy</value>
+  </data>
+  <data name="Common_Retry" xml:space="preserve">
+    <value>Thử lại</value>
+  </data>
+  <data name="Common_EmDash" xml:space="preserve">
+    <value>—</value>
+  </data>
+  <data name="Common_ErrorCode_Prefix" xml:space="preserve">
+    <value>Mã lỗi:</value>
+  </data>
+  <data name="Connectivity_OfflineBanner" xml:space="preserve">
+    <value>Không kết nối được máy chủ. Các thao tác ghi bị từ chối cho đến khi khôi phục.</value>
+  </data>
+  <data name="Connectivity_PollingBanner" xml:space="preserve">
+    <value>Đang làm mới danh sách theo chu kỳ (khoảng 3 giây) vì kênh trực tiếp tạm ngắt.</value>
+  </data>
+  <data name="Connectivity_Online" xml:space="preserve">
+    <value>Trực tiếp (SignalR)</value>
+  </data>
+  <data name="Connectivity_Polling" xml:space="preserve">
+    <value>Đang thử lại (HTTP)</value>
+  </data>
+  <data name="Connectivity_Offline" xml:space="preserve">
+    <value>Mất kết nối</value>
+  </data>
+  <data name="Kvgs_ConfirmButton" xml:space="preserve">
+    <value>Xác nhận KVGS</value>
+  </data>
+  <data name="Kvgs_ConfirmMessage_Format" xml:space="preserve">
+    <value>Xác nhận KVGS cho tờ khai {0}?</value>
+  </data>
+  <data name="Kvgs_ConfirmTitle" xml:space="preserve">
+    <value>Xác nhận KVGS</value>
+  </data>
+  <data name="Kvgs_Empty" xml:space="preserve">
+    <value>Chưa có tờ khai nào chờ KVGS.</value>
+  </data>
+  <data name="Kvgs_Error_Confirm_Format" xml:space="preserve">
+    <value>Xác nhận không thành công (mã {0}).</value>
+  </data>
+  <data name="Kvgs_PageTitle" xml:space="preserve">
+    <value>Xác nhận KVGS</value>
+  </data>
+  <data name="Kvgs_Refresh" xml:space="preserve">
+    <value>Làm mới</value>
+  </data>
+  <data name="Kvgs_Toast_Confirmed_Format" xml:space="preserve">
+    <value>Đã xác nhận KVGS cho tờ khai {0}.</value>
+  </data>
+  <data name="Kvgs_ConfirmedToday_Format" xml:space="preserve">
+    <value>Đã xác nhận hôm nay: {0} tờ khai</value>
+  </data>
+  <data name="Ledger_ConnectivityPrefix" xml:space="preserve">
+    <value>Kết nối:</value>
+  </data>
+  <data name="Ledger_Empty" xml:space="preserve">
+    <value>Không có bản ghi trên trang này.</value>
+  </data>
+  <data name="Ledger_Error_Load_Format" xml:space="preserve">
+    <value>Không tải được sổ B2 (mã {0}).</value>
+  </data>
+  <data name="Ledger_Error_Network" xml:space="preserve">
+    <value>Không tải được sổ B2 (lỗi mạng).</value>
+  </data>
+  <data name="Ledger_NextPage" xml:space="preserve">
+    <value>Trang sau</value>
+  </data>
+  <data name="Ledger_PageSummary_Format" xml:space="preserve">
+    <value>Trang {0}/{1}</value>
+  </data>
+  <data name="Ledger_PlateTrailer_Format" xml:space="preserve">
+    <value>{0} / {1}</value>
+  </data>
+  <data name="Ledger_PageTitle" xml:space="preserve">
+    <value>Sổ B2</value>
+  </data>
+  <data name="Ledger_PrevPage" xml:space="preserve">
+    <value>Trang trước</value>
+  </data>
+  <data name="Ledger_Status_AllExited" xml:space="preserve">
+    <value>Đã ra hết</value>
+  </data>
+  <data name="Ledger_Status_Cancelled" xml:space="preserve">
+    <value>Đã hủy</value>
+  </data>
+  <data name="Ledger_Status_KvgsConfirmed" xml:space="preserve">
+    <value>Đã KVGS</value>
+  </data>
+  <data name="Ledger_Status_Open" xml:space="preserve">
+    <value>Đang mở</value>
+  </data>
+  <data name="Ledger_YardCode_Format" xml:space="preserve">
+    <value>Bãi {0}</value>
+  </data>
+  <data name="Ledger_DailyHeader_Format" xml:space="preserve">
+    <value>📋 {0} — Trực chính: {1}</value>
+  </data>
+  <data name="Ledger_Date_Last30Days" xml:space="preserve">
+    <value>30 ngày</value>
+  </data>
+  <data name="Ledger_Date_Last7Days" xml:space="preserve">
+    <value>7 ngày</value>
+  </data>
+  <data name="Ledger_Date_Today" xml:space="preserve">
+    <value>Hôm nay</value>
+  </data>
+  <data name="Ledger_DisplayRange_Format" xml:space="preserve">
+    <value>Hiển thị {0}–{1} của {2}</value>
+  </data>
+  <data name="Ledger_Drawer_Title" xml:space="preserve">
+    <value>Chi tiết tờ khai</value>
+  </data>
+  <data name="Ledger_Drawer_DeclarationLabel" xml:space="preserve">
+    <value>Tờ khai:</value>
+  </data>
+  <data name="Ledger_Drawer_StatusLabel" xml:space="preserve">
+    <value>Trạng thái:</value>
+  </data>
+  <data name="Ledger_Drawer_ProcessorLabel" xml:space="preserve">
+    <value>Người làm:</value>
+  </data>
+  <data name="Ledger_Drawer_YardLabel" xml:space="preserve">
+    <value>Bãi:</value>
+  </data>
+  <data name="Ledger_Drawer_CompanyLabel" xml:space="preserve">
+    <value>Công ty:</value>
+  </data>
+  <data name="Ledger_Drawer_GoodsLabel" xml:space="preserve">
+    <value>Hàng hóa:</value>
+  </data>
+  <data name="Ledger_Drawer_EntryTimeLabel" xml:space="preserve">
+    <value>Vào lúc:</value>
+  </data>
+  <data name="Ledger_Drawer_VehiclesHeading_Format" xml:space="preserve">
+    <value>Xe ({0})</value>
+  </data>
+  <data name="Ledger_Drawer_VehicleEntry_Format" xml:space="preserve">
+    <value>Vào: {0}</value>
+  </data>
+  <data name="Ledger_Drawer_VehicleExit_Format" xml:space="preserve">
+    <value>Ra: {0}</value>
+  </data>
+  <data name="Ledger_Drawer_VehicleInside" xml:space="preserve">
+    <value>Trong cổng</value>
+  </data>
+  <data name="Ledger_Drawer_VehicleExited" xml:space="preserve">
+    <value>Đã ra</value>
+  </data>
+  <data name="Ledger_Drawer_LoadError" xml:space="preserve">
+    <value>Không tải được chi tiết tờ khai.</value>
+  </data>
+  <data name="Ledger_Filter_DateLabel" xml:space="preserve">
+    <value>Ngày</value>
+  </data>
+  <data name="Ledger_Filter_StatusLabel" xml:space="preserve">
+    <value>Trạng thái</value>
+  </data>
+  <data name="Ledger_Filter_Status_All" xml:space="preserve">
+    <value>Tất cả</value>
+  </data>
+  <data name="Ledger_Filter_Status_AllExited" xml:space="preserve">
+    <value>Đã ra hết</value>
+  </data>
+  <data name="Ledger_Filter_Status_Cancelled" xml:space="preserve">
+    <value>Đã hủy</value>
+  </data>
+  <data name="Ledger_Filter_Status_KvgsConfirmed" xml:space="preserve">
+    <value>Đã KVGS</value>
+  </data>
+  <data name="Ledger_Filter_Status_Open" xml:space="preserve">
+    <value>Đang mở</value>
+  </data>
+  <data name="Ledger_Filter_YardLabel" xml:space="preserve">
+    <value>Bãi</value>
+  </data>
+  <data name="Ledger_ResetFilters" xml:space="preserve">
+    <value>Đặt lại</value>
+  </data>
+  <data name="Ledger_Search_Button" xml:space="preserve">
+    <value>Tìm</value>
+  </data>
+  <data name="Ledger_Search_Label" xml:space="preserve">
+    <value>Tìm (biển / số tờ khai)</value>
+  </data>
+  <data name="Ledger_Subtitle_Format" xml:space="preserve">
+    <value>Sổ B2 — {0}</value>
+  </data>
+  <data name="Ledger_UnexitedOnly" xml:space="preserve">
+    <value>Chỉ tờ còn xe trong cổng</value>
+  </data>
+  <data name="Ledger_YardFilter_All" xml:space="preserve">
+    <value>Tất cả bãi</value>
+  </data>
+  <data name="Entry_PageTitle" xml:space="preserve">
+    <value>Nhập xe vào</value>
+  </data>
+  <data name="Entry_Section_Declaration" xml:space="preserve">
+    <value>Tờ khai</value>
+  </data>
+  <data name="Entry_DeclarationNumberLabel" xml:space="preserve">
+    <value>Số tờ khai (12 chữ số)</value>
+  </data>
+  <data name="Entry_ProcessorLabel" xml:space="preserve">
+    <value>Người làm thủ tục</value>
+  </data>
+  <data name="Entry_CompanyLabel" xml:space="preserve">
+    <value>Tên công ty</value>
+  </data>
+  <data name="Entry_GoodsLabel" xml:space="preserve">
+    <value>Tên hàng</value>
+  </data>
+  <data name="Entry_YardLabel" xml:space="preserve">
+    <value>Tên bãi</value>
+  </data>
+  <data name="Entry_Section_Vehicle" xml:space="preserve">
+    <value>Xe đầu tiên</value>
+  </data>
+  <data name="Entry_PlateLabel" xml:space="preserve">
+    <value>Biển số xe</value>
+  </data>
+  <data name="Entry_TrailerLabel" xml:space="preserve">
+    <value>Số mooc/Cont</value>
+  </data>
+  <data name="Entry_NoteLabel" xml:space="preserve">
+    <value>Ghi chú</value>
+  </data>
+  <data name="Entry_Cancel" xml:space="preserve">
+    <value>Hủy</value>
+  </data>
+  <data name="Entry_Save" xml:space="preserve">
+    <value>Lưu</value>
+  </data>
+  <data name="Entry_SaveAndContinue" xml:space="preserve">
+    <value>Lưu và nhập xe khác</value>
+  </data>
+  <data name="Entry_SwitchDeclaration" xml:space="preserve">
+    <value>Đổi tờ khai</value>
+  </data>
+  <data name="Entry_AddChildBanner_Format" xml:space="preserve">
+    <value>Đang thêm xe vào tờ khai {0}</value>
+  </data>
+  <data name="Entry_Error_LoadMaster" xml:space="preserve">
+    <value>Không tải được danh sách bãi hoặc người làm thủ tục.</value>
+  </data>
+  <data name="Entry_Error_MasterRequired" xml:space="preserve">
+    <value>Chọn người làm thủ tục và bãi.</value>
+  </data>
+  <data name="Entry_Error_DeclarationInvalid" xml:space="preserve">
+    <value>Số tờ khai phải gồm đúng 12 chữ số.</value>
+  </data>
+  <data name="Entry_Error_PlateInvalid" xml:space="preserve">
+    <value>Biển số không hợp lệ.</value>
+  </data>
+  <data name="Entry_Error_CompanyRequired" xml:space="preserve">
+    <value>Nhập tên công ty.</value>
+  </data>
+  <data name="Entry_Error_GoodsRequired" xml:space="preserve">
+    <value>Nhập tên hàng.</value>
+  </data>
+  <data name="Entry_Error_CreateDeclaration" xml:space="preserve">
+    <value>Không tạo được tờ khai (kiểm tra dữ liệu hoặc kết nối máy chủ).</value>
+  </data>
+  <data name="Entry_Error_SaveVehicle" xml:space="preserve">
+    <value>Không thêm được xe (kiểm tra kết nối máy chủ).</value>
+  </data>
+  <data name="Entry_Toast_Saved" xml:space="preserve">
+    <value>Đã lưu tờ khai</value>
+  </data>
+  <data name="Entry_Toast_VehicleAdded" xml:space="preserve">
+    <value>Đã thêm xe</value>
+  </data>
+  <data name="Exit_PageTitle" xml:space="preserve">
+    <value>Xác nhận xe ra</value>
+  </data>
+  <data name="Exit_SearchLabel" xml:space="preserve">
+    <value>Nhập 3–4 số cuối biển số</value>
+  </data>
+  <data name="Exit_SearchButton" xml:space="preserve">
+    <value>Tìm</value>
+  </data>
+  <data name="Exit_MarkExit" xml:space="preserve">
+    <value>Đánh dấu xe đã ra</value>
+  </data>
+  <data name="Exit_Result_DeclarationPrefix" xml:space="preserve">
+    <value>Tờ khai: </value>
+  </data>
+  <data name="Exit_Error_NoMatch_Format" xml:space="preserve">
+    <value>Không tìm thấy xe khớp với '{0}' đang ở trong cổng.</value>
+  </data>
+  <data name="Exit_Error_Search" xml:space="preserve">
+    <value>Không tìm được (kiểm tra kết nối máy chủ).</value>
+  </data>
+  <data name="Exit_Error_MarkExit" xml:space="preserve">
+    <value>Không đánh dấu được (kiểm tra kết nối hoặc quyền).</value>
+  </data>
+  <data name="Exit_Warning_TooMany" xml:space="preserve">
+    <value>Quá nhiều kết quả. Hãy nhập đủ 4 chữ số.</value>
+  </data>
+  <data name="Exit_Toast_ExitMarked_Format" xml:space="preserve">
+    <value>Đã đánh dấu {0} ra cổng</value>
+  </data>
+  <data name="Exit_Toast_DeclarationAllExited" xml:space="preserve">
+    <value>Tờ khai đủ điều kiện KVGS (tất cả xe đã ra).</value>
+  </data>
+  <data name="Exit_SessionFooter" xml:space="preserve">
+    <value>Mẹo: Bấm Tìm sau khi nhập 3–4 số cuối; chọn xe rồi bấm Đánh dấu xe đã ra.</value>
+  </data>
+  <data name="MasterData_PageTitle" xml:space="preserve">
+    <value>Quản trị — Dữ liệu chuẩn</value>
+  </data>
+  <data name="MasterData_Tab_Processors" xml:space="preserve">
+    <value>Người làm thủ tục</value>
+  </data>
+  <data name="MasterData_Tab_Yards" xml:space="preserve">
+    <value>Bãi</value>
+  </data>
+  <data name="MasterData_AddProcessor" xml:space="preserve">
+    <value>+ Thêm người làm thủ tục</value>
+  </data>
+  <data name="MasterData_AddYard" xml:space="preserve">
+    <value>+ Thêm bãi</value>
+  </data>
+  <data name="MasterData_Edit" xml:space="preserve">
+    <value>Sửa</value>
+  </data>
+  <data name="MasterData_ToggleActive" xml:space="preserve">
+    <value>Đổi trạng thái</value>
+  </data>
+  <data name="MasterData_Status_Active" xml:space="preserve">
+    <value>Hoạt động</value>
+  </data>
+  <data name="MasterData_Status_Inactive" xml:space="preserve">
+    <value>Ngưng</value>
+  </data>
+  <data name="MasterData_FooterNote" xml:space="preserve">
+    <value>Vô hiệu hóa không xóa lịch sử. Tên cũ vẫn hiển thị trong các tờ khai đã nhập.</value>
+  </data>
+  <data name="MasterData_Error_Load" xml:space="preserve">
+    <value>Không tải được dữ liệu chuẩn.</value>
+  </data>
+  <data name="MasterData_Error_Save" xml:space="preserve">
+    <value>Thao tác không thành công (kiểm tra kết nối hoặc quyền).</value>
+  </data>
+  <data name="MasterData_AddProcessorTitle" xml:space="preserve">
+    <value>Thêm người làm thủ tục</value>
+  </data>
+  <data name="MasterData_EditProcessorTitle" xml:space="preserve">
+    <value>Sửa người làm thủ tục</value>
+  </data>
+  <data name="MasterData_ProcessorNamePrompt" xml:space="preserve">
+    <value>Họ và tên</value>
+  </data>
+  <data name="MasterData_AddYardTitle" xml:space="preserve">
+    <value>Thêm bãi</value>
+  </data>
+  <data name="MasterData_EditYardTitle" xml:space="preserve">
+    <value>Sửa bãi</value>
+  </data>
+  <data name="MasterData_YardCodePrompt" xml:space="preserve">
+    <value>Mã bãi</value>
+  </data>
+  <data name="MasterData_YardNamePrompt" xml:space="preserve">
+    <value>Tên đầy đủ</value>
+  </data>
+  <data name="MasterData_DeactivateTitle" xml:space="preserve">
+    <value>Xác nhận vô hiệu hóa</value>
+  </data>
+  <data name="MasterData_DeactivateProcessorMessage" xml:space="preserve">
+    <value>Vô hiệu hóa người làm thủ tục này?</value>
+  </data>
+  <data name="MasterData_DeactivateYardMessage" xml:space="preserve">
+    <value>Vô hiệu hóa bãi này?</value>
+  </data>
+  <data name="Supervisor_HomeTitle" xml:space="preserve">
+    <value>Trang chủ giám sát</value>
+  </data>
+  <data name="Supervisor_HomeBody" xml:space="preserve">
+    <value>Tài khoản giám sát không có quyền nhập xe hay xác nhận xe ra. Vui lòng dùng các chức năng khác (sổ B2, KVGS…) khi được triển khai.</value>
+  </data>
+  <data name="Status_FontSize_Label" xml:space="preserve">
+    <value>Cỡ chữ:</value>
+  </data>
+  <data name="Status_FontSize_Normal" xml:space="preserve">
+    <value>Bình thường</value>
+  </data>
+  <data name="Status_FontSize_Large" xml:space="preserve">
+    <value>Lớn</value>
+  </data>
+  <data name="Status_FontSize_ExtraLarge" xml:space="preserve">
+    <value>Rất lớn</value>
+  </data>
+  <data name="Status_FontSize_RestartHint" xml:space="preserve">
+    <value>Đã lưu cỡ chữ. Đăng nhập lại để áp dụng.</value>
+  </data>
+  <data name="Status_Shortcuts_F1" xml:space="preserve">
+    <value>Phím tắt: F1</value>
+  </data>
+  <data name="Status_Session_Label" xml:space="preserve">
+    <value>Mã phiên:</value>
+  </data>
+  <data name="Status_Session_None" xml:space="preserve">
+    <value>—</value>
+  </data>
+  <data name="Status_AppVersion" xml:space="preserve">
+    <value>v1.0.0</value>
+  </data>
+  <data name="TopBar_Badge_Online" xml:space="preserve">
+    <value>🟢 Online</value>
+  </data>
+  <data name="TopBar_Badge_Polling" xml:space="preserve">
+    <value>🟡 Đang thử lại</value>
+  </data>
+  <data name="TopBar_Badge_Offline" xml:space="preserve">
+    <value>🔴 Mất kết nối</value>
+  </data>
+  <data name="Sidebar_Item_Ledger" xml:space="preserve">
+    <value>📋 Sổ B2</value>
+  </data>
+  <data name="Sidebar_Item_Entry" xml:space="preserve">
+    <value>➕ Nhập</value>
+  </data>
+  <data name="Sidebar_Item_Exit" xml:space="preserve">
+    <value>🔍 Xe ra</value>
+  </data>
+  <data name="Sidebar_Item_Kvgs" xml:space="preserve">
+    <value>✅ KVGS</value>
+  </data>
+  <data name="Sidebar_Item_MasterData" xml:space="preserve">
+    <value>🗂️ Danh mục</value>
+  </data>
+  <data name="Sidebar_Item_Users" xml:space="preserve">
+    <value>👥 Người dùng</value>
+  </data>
+  <data name="Connectivity_Detail_Title" xml:space="preserve">
+    <value>Trạng thái kết nối</value>
+  </data>
+  <data name="Connectivity_Detail_Online" xml:space="preserve">
+    <value>Kênh trực tiếp với máy chủ đang hoạt động.</value>
+  </data>
+  <data name="Connectivity_Detail_Polling" xml:space="preserve">
+    <value>Kênh trực tiếp tạm ngắt — đang đồng bộ qua HTTP mỗi ~3 giây. Vẫn có thể nhập / xác nhận; các máy khác hội tụ trong tối đa 3 giây.</value>
+  </data>
+  <data name="Connectivity_Detail_Offline" xml:space="preserve">
+    <value>Không kết nối được máy chủ. Các thao tác ghi tạm ngừng cho đến khi khôi phục.</value>
+  </data>
+  <data name="UserMenu_ChangePassword" xml:space="preserve">
+    <value>Đổi mật khẩu</value>
+  </data>
+  <data name="UserMenu_Suffix" xml:space="preserve">
+    <value> ▾</value>
+  </data>
+  <data name="Common_Close" xml:space="preserve">
+    <value>Đóng</value>
+  </data>
+  <data name="Shortcuts_Title" xml:space="preserve">
+    <value>Phím tắt</value>
+  </data>
+  <data name="Shortcuts_Body" xml:space="preserve">
+    <value>F1 — Mở danh sách phím tắt
+F5 — Làm mới danh sách
+/ — Đặt con trỏ vào ô tìm kiếm
+Enter — Tìm / mở chi tiết / xác nhận
+Esc — Đóng modal / xóa tìm kiếm
+Alt+1 … Alt+8 — Chuyển nhanh giữa các tab
+
+(Các phím tắt chưa kích hoạt sẽ được bổ sung ở phiên bản tiếp theo.)</value>
+  </data>
+  <data name="Common_Error_ServerUnreachable" xml:space="preserve">
+    <value>Không kết nối được máy chủ ở cổng vào. Kiểm tra mạng rồi thử lại.</value>
+  </data>
+  <data name="Entry_Error_DuplicateNumber" xml:space="preserve">
+    <value>Số tờ khai này đã có trong sổ (ở một tờ khai chưa hủy). Kiểm tra lại số trước khi lưu.</value>
+  </data>
+  <data name="Exit_Error_AlreadyExited" xml:space="preserve">
+    <value>Xe này đã được đánh dấu ra ở máy khác. Tìm lại để xem trạng thái mới nhất.</value>
+  </data>
+  <data name="Exit_Error_DeclarationCancelled" xml:space="preserve">
+    <value>Tờ khai của xe này đã bị hủy, không đánh dấu ra được.</value>
+  </data>
+  <data name="Login_SessionExpired_Title" xml:space="preserve">
+    <value>Phiên đăng nhập đã hết hạn</value>
+  </data>
+  <data name="Login_SessionExpired_Message" xml:space="preserve">
+    <value>Vui lòng đăng nhập lại để tiếp tục làm việc.</value>
+  </data>
+</root>
